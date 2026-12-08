@@ -1,0 +1,37 @@
+node_modules/
+dist/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+*.log
+.DS_Store
+.vscode/
+
+# Large AI Model Weights & Caches (download locally at setup — exceeds GitHub 100 MB limit)
+*.safetensors
+*.pth
+*.pt
+*.bin
+*.onnx
+*.ckpt
+ai-worker/weights/
+ai-worker/gfpgan/
+ai-worker/ACE-Step-1.5/
+ai-worker/.cache/
+ai-worker/sfx_cache/
+
+# Private User Voice Profiles & Generated Logs
+ai-worker/voice_profiles/
+logs/
+
+*.wav
+*.mp3
+*.mp4
+*.avi
+*.zip
+*.tar
+*.tar.gz
+outputs/
+ai-worker/outputs/

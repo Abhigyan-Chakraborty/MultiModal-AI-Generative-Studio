@@ -1,0 +1,7 @@
+.cache/
+__pycache__/
+.pytest_cache/
+fixtures/reference_audio/*.wav
+fixtures/reference_audio/*.ogg
+fixtures/reference_audio/*.m4a
+fixtures/reference_audio/*.mp3

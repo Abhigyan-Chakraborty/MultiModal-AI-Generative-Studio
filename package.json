@@ -1,0 +1,15 @@
+{
+  "name": "generative-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Photoshop-style prompt-driven regional generative editor powered by Ollama Llama 3.2 and Local Diffusers",
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix frontend install",
+    "dev:server": "npm --prefix server run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "dev:ai": "ai-worker\\.venv\\Scripts\\python.exe -m uvicorn main:app --host 127.0.0.1 --port 8000 --app-dir ai-worker",
+    "test:server": "npm --prefix server test",
+    "test:ai": "ai-worker\\.venv\\Scripts\\python.exe -m pytest ai-worker/tests",
+    "build": "npm --prefix server run build && npm --prefix frontend run build"
+  }
+}

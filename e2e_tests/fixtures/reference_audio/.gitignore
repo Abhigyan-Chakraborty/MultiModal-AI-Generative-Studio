@@ -1,0 +1,7 @@
+# Keep downloaded reference benchmark audio binaries out of git
+*.wav
+*.ogg
+*.m4a
+*.mp3
+*.flac
+!README.md

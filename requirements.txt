@@ -1,0 +1,4 @@
+# Root requirements entry point delegating to ai-worker/requirements.txt
+# GPU (CUDA 12.4) users should install torch/torchvision/torchaudio with:
+#   --index-url https://download.pytorch.org/whl/cu124
+-r ai-worker/requirements.txt
