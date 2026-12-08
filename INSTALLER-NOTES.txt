@@ -1,0 +1,9 @@
+Nay's Imaginations Beginner Installer
+Files:
+- INSTALL.bat
+- Install-NaysImaginations.ps1
+- RUN-STUDIO.bat
+- README-INSTALLER.md
+
+Copy all files into the root of the extracted MultiModal-AI-Generative-Studio repository.
+Double-click INSTALL.bat.

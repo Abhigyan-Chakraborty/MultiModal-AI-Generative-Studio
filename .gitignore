@@ -8,6 +8,7 @@ __pycache__/
 *.log
 .DS_Store
 .vscode/
+.nays-install.json
 
 # Large AI Model Weights & Caches (download locally at setup — exceeds GitHub 100 MB limit)
 *.safetensors
